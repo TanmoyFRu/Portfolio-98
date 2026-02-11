@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tanmoy Dev | Neo-95 OS</title>
+</head>
+
+<body>
+  <!-- CRT Filter Layers -->
+  <div id="crt-overlay"></div>
+  <div id="crt-vignette"></div>
+
+  <!-- Loading Sequence -->
+  <div id="loading-screen">
+    <div id="bios-output"></div>
+  </div>
+
+  <!-- Main Desktop -->
+  <div id="desktop"></div>
+
+  <!-- Taskbar -->
+  <div id="taskbar" class="win-outset">
+    <div id="start-button" class="win-outset">
+      Start
+    </div>
+    <div id="active-tasks"></div>
+    <div id="clock">12:00 PM</div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
